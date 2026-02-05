@@ -1,0 +1,15 @@
+# =========================
+# Fashion MNIST CNN - Requirements
+# =========================
+
+# Core dependencies
+numpy<2  # ONNX Runtime aún no soporta NumPy 2.x
+matplotlib>=3.7.0
+opencv-python>=4.8.0.76
+keras>=3.0.0
+tensorflow>=2.14.0
+
+# ONNX conversion and runtime
+tf2onnx>=1.16.0
+onnx>=1.14.1
+onnxruntime-silicon==1.16.3  # ONNX Runtime optimizado para Apple Silicon
